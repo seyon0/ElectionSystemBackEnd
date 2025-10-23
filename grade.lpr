@@ -1,0 +1,5 @@
+program grade;
+begin
+
+end.
+

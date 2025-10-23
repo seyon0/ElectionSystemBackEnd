@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="oddevenasses.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="15"/>
+        <CursorPos X="23" Y="25"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="3">
+      <Position>
+        <Filename Value="oddevenasses.lpr"/>
+        <Caret Line="28" Column="8" TopLine="14"/>
+      </Position>
+      <Position>
+        <Filename Value="oddevenasses.lpr"/>
+        <Caret Line="17" Column="24" TopLine="10"/>
+      </Position>
+      <Position>
+        <Filename Value="oddevenasses.lpr"/>
+        <Caret Line="25" Column="22" TopLine="10"/>
+      </Position>
+      <Position>
+        <Filename Value="oddevenasses.lpr"/>
+        <Caret Line="26" Column="6" TopLine="20"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

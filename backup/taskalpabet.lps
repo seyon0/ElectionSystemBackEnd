@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="taskalpabet.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos X="22" Y="14"/>
+        <UsageCount Value="29"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="45" Column="23" TopLine="37"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="46" Column="3" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="60" Column="3" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="59" Column="23" TopLine="52"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="73" Column="23" TopLine="65"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="87" Column="22" TopLine="79"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="100" Column="23" TopLine="92"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="113" Column="23" TopLine="105"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="126" Column="23" TopLine="118"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="140" Column="22" TopLine="132"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="154" Column="22" TopLine="146"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="168" Column="23" TopLine="160"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="181" Column="22" TopLine="173"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="194" Column="22" TopLine="186"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="207" Column="24" TopLine="199"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="220" Column="25" TopLine="212"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="233" Column="24" TopLine="225"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="246" Column="23" TopLine="238"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="259" Column="23" TopLine="251"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="272" Column="23" TopLine="264"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="285" Column="24" TopLine="277"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="297" Column="27" TopLine="288"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="310" Column="25" TopLine="302"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="323" Column="23" TopLine="315"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="335" Column="27" TopLine="328"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="337" Column="36" TopLine="326"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="336" Column="23" TopLine="328"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="349" Column="26" TopLine="341"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="359" Column="10" TopLine="344"/>
+      </Position>
+      <Position>
+        <Filename Value="taskalpabet.lpr"/>
+        <Caret Line="362" Column="4"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

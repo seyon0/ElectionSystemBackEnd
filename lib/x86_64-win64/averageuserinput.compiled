@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1525897257"/>
+  <Params Value="-MObjFPC -Scghi -O1 -gw3 -gl -l -vewnhibq -FiC:\Users\seyon\Desktop\exercise\lib\x86_64-win64 -FuC:\Users\seyon\Desktop\exercise\ -FUC:\Users\seyon\Desktop\exercise\lib\x86_64-win64\ -FEC:\Users\seyon\Desktop\exercise\ -oC:\Users\seyon\Desktop\exercise\averageuserinput.exe averageuserinput.lpr"/>
+  <Complete Value="False"/>
+</CONFIG>

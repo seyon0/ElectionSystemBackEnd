@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="electionsystem1.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="electionsystem"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="154"/>
+        <CursorPos X="11" Y="169"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="4">
+      <Position>
+        <Filename Value="electionsystem1.lpr"/>
+        <Caret Line="67" Column="3" TopLine="52"/>
+      </Position>
+      <Position>
+        <Filename Value="electionsystem1.lpr"/>
+        <Caret Line="60" Column="49" TopLine="54"/>
+      </Position>
+      <Position>
+        <Filename Value="electionsystem1.lpr"/>
+        <Caret Line="65" Column="39" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="electionsystem1.lpr"/>
+        <Caret Line="149" Column="65" TopLine="140"/>
+      </Position>
+      <Position>
+        <Filename Value="electionsystem1.lpr"/>
+        <Caret Line="170" Column="68" TopLine="160"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

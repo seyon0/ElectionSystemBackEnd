@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="numbercount.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos Y="51"/>
+        <UsageCount Value="27"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="24">
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="3" Column="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="37" Column="10" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="29" Column="16" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="26" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="36" Column="7" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="26" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="34" Column="26" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="31" Column="20" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="37" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="31" Column="19" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="38" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="33" Column="10" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="31" Column="19" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="37" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="31" Column="20" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="33" Column="10" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="40" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="33" Column="37" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="31" Column="19" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="35" Column="24" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="32" Column="27" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="33" Column="38" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="34" Column="10" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="30" Column="50" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="numbercount.lpr"/>
+        <Caret Line="36" Column="80" TopLine="22"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

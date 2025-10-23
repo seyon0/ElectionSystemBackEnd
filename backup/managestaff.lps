@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="managestaff.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="15"/>
+        <CursorPos X="25" Y="26"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="6">
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="22" Column="26"/>
+      </Position>
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="29" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="26" Column="87" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="10" Column="16"/>
+      </Position>
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="31" Column="10" TopLine="17"/>
+      </Position>
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="6" Column="33"/>
+      </Position>
+      <Position>
+        <Filename Value="managestaff.lpr"/>
+        <Caret Line="26" Column="25" TopLine="18"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
